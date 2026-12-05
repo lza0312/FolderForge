@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Folder Studio - 文件夹外显名 / 图标 / 属性 + 链接工具
+FolderForge - 文件夹外显名 / 图标 / 属性 + 链接工具
 
 Tab 1  外显名 / 图标 / 悬浮标注 / 属性
     通过 desktop.ini 的 [.ShellClassInfo] 段设置 LocalizedResourceName（外显名）、
@@ -875,7 +875,7 @@ def create_link(kind: str, target: str, link: str):
 # 链接记录：默认只记本软件创建/修改过的，不自动扫盘
 # ---------------------------------------------------------------------------
 
-LINKS_FILE = "folder_studio_links.json"
+LINKS_FILE = "folder_forge_links.json"
 LINK_KIND_NAMES = {
     "symlink": "符号链接", "junction": "目录联接",
     "hardlink": "硬链接", "shortcut": "快捷方式",
@@ -1171,7 +1171,7 @@ CYAN = "#5ec8d8"
 APP_VERSION = "2.3"
 
 # 项目仓库地址：底栏左下角显示，点击用浏览器打开
-REPO_URL = "https://github.com/lza0312/FolderStudio"
+REPO_URL = "https://github.com/lza0312/FolderForge"
 
 # 构建时间（重新打包 exe 时改这里）：底栏右下角显示「构建于 yyyy/mm/dd」
 BUILD_DATE = "2026/11/13"
@@ -1219,7 +1219,7 @@ def apply_font_scale(scale):
 
 # ---- 设置持久化（写到 exe / 脚本所在目录） ----
 
-SETTINGS_FILE = "folder_studio_settings.json"
+SETTINGS_FILE = "folder_forge_settings.json"
 
 
 def parse_geometry(text):
@@ -1559,13 +1559,13 @@ def install_file_drop(root, on_drop):
 # 主界面
 # ---------------------------------------------------------------------------
 
-class FolderStudio(tk.Tk):
+class FolderForge(tk.Tk):
     def __init__(self):
         super().__init__()
         init_fonts(self)
         self.settings = load_settings()
         apply_font_scale(self.settings["scale"])
-        self.title(f"Folder Studio v{APP_VERSION} · 文件夹外显名 / 图标 / 链接工具")
+        self.title(f"FolderForge v{APP_VERSION} · 文件夹外显名 / 图标 / 链接工具")
         # 上次关闭时的位置与尺寸；没有记录或超出屏幕时用默认值
         self.geometry(self._initial_geometry())
         self.minsize(820, 540)
@@ -1875,7 +1875,7 @@ class FolderStudio(tk.Tk):
         bar.pack(fill="x")
 
         # 左：标题（去掉副标题，缩短头部高度）
-        tk.Label(bar, text="Folder Studio", bg=BG, fg=FG,
+        tk.Label(bar, text="FolderForge", bg=BG, fg=FG,
                  font=FONT_B).pack(side="left", padx=(14, 10), pady=(6, 6))
 
         # 中：页签（固定尺寸，切换只改颜色）
@@ -3346,7 +3346,7 @@ def main():
         faulthandler.enable(file=crash, all_threads=True)
     except Exception:
         pass
-    app = FolderStudio()
+    app = FolderForge()
     app.mainloop()
 
 
@@ -3364,7 +3364,7 @@ if __name__ == "__main__":
         try:
             ctypes.windll.user32.MessageBoxW(
                 None, "程序启动失败，详情已写入 error.log：\n\n" + detail,
-                "Folder Studio", 0x10
+                "FolderForge", 0x10
             )
         except Exception:
             pass

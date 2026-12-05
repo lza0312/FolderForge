@@ -1,4 +1,4 @@
-# Folder Studio
+# FolderForge
 
 一个 Windows 下的文件夹「外显名 / 图标 / 链接」小工具，用 Python + tkinter 写成，打包为单文件 exe 直接运行。
 
@@ -12,7 +12,7 @@
 
 ## 运行
 
-- 直接双击 `FolderStudio.exe`（位于 Releases）。
+- 直接双击 `FolderForge.exe`（位于 Releases）。
 - 或源码运行（需 Python 3.12）：
 
   ```bash
@@ -26,17 +26,17 @@
 
 ```bash
 pip install pyinstaller pillow
-pyinstaller --onefile --windowed --icon app.ico --name FolderStudio folder_tool.py
+pyinstaller --onefile --windowed --icon app.ico --name FolderForge folder_tool.py
 ```
 
-生成的 `dist/FolderStudio.exe` 即为单文件可执行程序；首次启动会在同目录生成 `ico/` 下的默认角标资源。
+生成的 `dist/FolderForge.exe` 即为单文件可执行程序；首次启动会在同目录生成 `ico/` 下的默认角标资源。
 
 ## 目录结构
 
 ```
 folder_tool.py            主程序
 app.ico                  窗口图标
-FolderStudio.spec        PyInstaller 配置
+FolderForge.spec        PyInstaller 配置
 ico/                     自带角标图标（运行时自动生成）
 ```
 

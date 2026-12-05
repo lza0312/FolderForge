@@ -1,5 +1,5 @@
 @echo off
-rem Folder Studio 启动脚本（管理员权限）
+rem FolderForge 启动脚本（管理员权限）
 rem 需要创建「符号链接」时直接双击这个，会弹出 UAC 授权窗口。
 
 setlocal

@@ -9,11 +9,11 @@ __pycache__/
 error.log
 
 # ---- 用户运行时数据（首次启动自动生成，含个人链接记录） ----
-folder_studio_settings.json
-folder_studio_links.json
+folder_forge_settings.json
+folder_forge_links.json
 
 # ---- 打包后的单文件 exe（二进制走 Release，不进仓库） ----
-FolderStudio.exe
+FolderForge.exe
 
 # ---- 测试 / 临时脚本 ----
 _smoke*.py
