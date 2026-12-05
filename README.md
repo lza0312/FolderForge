@@ -2,6 +2,8 @@
 
 一个 Windows 下的文件夹「外显名 / 图标 / 链接」小工具，用 Python + tkinter 写成，打包为单文件 exe 直接运行。
 
+> 原名 Folder Studio，2026-12-05 改名。仓库：https://github.com/lza0312/FolderForge ｜ 下载：https://github.com/lza0312/FolderForge/releases
+
 ## 功能
 
 - **外显名 / 悬浮提示 / 图标**：通过 `desktop.ini`（`A + H + S` 属性，与系统自建一致）设置文件夹显示名、鼠标悬停提示、自定义图标；文件属性可直接勾选只读 / 系统 / 隐藏。
